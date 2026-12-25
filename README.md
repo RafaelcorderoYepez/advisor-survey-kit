@@ -16,7 +16,7 @@ Tema, componentes, sincronización de leads y documento de propuesta compartidos
 ## Instalar en un survey
 
 ```bash
-bun add github:RafaelcorderoYepez/survey-kit      # o fija una versión: ...survey-kit#v0.1.0
+bun add github:RafaelcorderoYepez/advisor-survey-kit      # o fija una versión: ...survey-kit#v0.1.0
 ```
 
 `src/styles.css` de la app:
